@@ -118,7 +118,7 @@
         <span class="cb-wide" style="font-size: 40px; line-height: 1" data-price data-pass="{% render 'tk-price', cents: passport_price %}" data-rit="{% render 'tk-price', cents: ritual_price %}">{% render 'tk-price', cents: passport_price %}</span>
         <span class="cb-mono" style="font-size: 13px; opacity: .55; text-decoration: line-through" data-pass-show>{{ section.settings.future_price }}</span>
       </div>
-      <a href="{{ base }}?edition=passport" class="cb-btn" data-cta>Reserve the Passport</a>
+      <a href="{{ base }}?edition=passport" class="cb-btn" data-cta>Get the Passport</a>
     </div>
   </tk-box>
 </section>
@@ -146,7 +146,7 @@
         qa('[data-pass-show]').forEach(function (el) { el.hidden = !pass; });
         q('[data-rit-only]').hidden = pass;
         var price = q('[data-price]'); price.textContent = pass ? price.dataset.pass : price.dataset.rit;
-        var cta = q('[data-cta]'); cta.textContent = pass ? 'Reserve the Passport' : 'Reserve the Ritual'; cta.href = self.dataset.base + '?edition=' + plan;
+        var cta = q('[data-cta]'); cta.textContent = pass ? 'Get the Passport' : 'Get the Ritual'; cta.href = self.dataset.base + '?edition=' + plan;
       };
       qa('[data-plan]').forEach(function (b, i, all) {
         b.addEventListener('click', function () { plan = b.dataset.plan; open = true; render(); });

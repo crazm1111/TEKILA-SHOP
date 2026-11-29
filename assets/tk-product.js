@@ -176,7 +176,7 @@
       if (btn && !this.busy) {
         var label, ok;
         if (this.step === 1) { ok = !!pick; label = pick ? 'Confirm Nº ' + pick : 'Choose your number'; }
-        else { ok = name.length >= 2; label = ok ? 'Reserve Passport Nº ' + pick : 'Add your name'; }
+        else { ok = name.length >= 2; label = ok ? 'Get Passport Nº ' + pick : 'Add your name'; }
         btn.textContent = label; btn.setAttribute('aria-disabled', ok ? 'false' : 'true');
       }
     }
@@ -229,7 +229,7 @@
         if (pass) { props['Passport Nº'] = String(this.pick); props['Name on passport'] = this.name.trim(); }
         await fetch('/cart/clear.js', { method: 'POST', headers: { 'Content-Type': 'application/json' } });
         var res = await fetch('/cart/add.js', { method: 'POST', headers: { 'Content-Type': 'application/json', accept: 'application/json' }, body: JSON.stringify({ items: [{ id: v.id, quantity: 1, properties: props }] }) });
-        if (!res.ok) { var err = {}; try { err = await res.json(); } catch (e) {} throw new Error(err.description || 'Could not reserve right now.'); }
+        if (!res.ok) { var err = {}; try { err = await res.json(); } catch (e) {} throw new Error(err.description || 'Could not add it right now. Please try again.'); }
         if (window.TKPay && this.dataset.checkout !== 'false') {
           // EasyKash sheet (snippets/tk-pay.liquid) replaces Shopify checkout when it's switched on
           this.busy = false; btn.removeAttribute('aria-busy'); this.render();

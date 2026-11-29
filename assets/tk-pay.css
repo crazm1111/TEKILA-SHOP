@@ -115,3 +115,5 @@ shopify-accelerated-checkout-cart,
 .tkpay-done { position: fixed; inset: 0; z-index: 2147483000; display: grid; place-items: center; background: rgba(251, 246, 236, .96); font-family: var(--tk-f-sans, system-ui, sans-serif); color: #171310; text-align: center; }
 .tkpay-done div { display: flex; flex-direction: column; gap: 6px; }
 .tkpay-done b { font-size: 22px; }
+
+.tkpay-done[hidden] { display: none; }

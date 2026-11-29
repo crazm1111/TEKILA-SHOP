@@ -29,9 +29,9 @@
     <h2 id="pk-h-{{ section.id }}" style="margin: 0 0 16px"><span class="y-wide" style="font-size: 30px; line-height: .9">{{ section.settings.heading }}</span></h2>
 
     <div class="za-sw" role="radiogroup" aria-label="Choose the Ritual or the Passport">
-      <span class="za-knob za-knob-p" aria-hidden="true" data-knob></span>
-      <button type="button" role="radio" aria-checked="false" class="za-o" data-plan="ritual" tabindex="-1">Ritual</button>
-      <button type="button" role="radio" aria-checked="true" class="za-o" data-plan="passport">Passport</button>
+      <span class="za-knob" aria-hidden="true" data-knob></span>
+      <button type="button" role="radio" aria-checked="true" class="za-o" data-plan="ritual">Ritual</button>
+      <button type="button" role="radio" aria-checked="false" class="za-o" data-plan="passport" tabindex="-1">Passport</button>
     </div>
 
     <div class="za-wrap">
@@ -48,7 +48,7 @@
           <span style="font-size: 12px; font-weight: 700; line-height: 1.15">Your name</span>
         </div>
         <div class="cb-item cb-bottle" data-item="bottle">{%- render 'tk-bottle', w: 200 -%}</div>
-        <button type="button" class="cb-front" aria-label="Open the box" data-front><span class="cb-front-mark">Tekila</span><span class="cb-front-sub" data-boxsub>THE PASSPORT</span></button>
+        <button type="button" class="cb-front" aria-label="Open the box" data-front><span class="cb-front-mark">Tekila</span><span class="cb-front-sub" data-boxsub>THE RITUAL</span></button>
       </div>
     </div>
 
@@ -63,14 +63,14 @@
 
     <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 22px; padding-top: 18px; border-top: 1.5px dashed rgba(23,19,16,.3)">
       <span class="y-mono" style="font-size: 11px; letter-spacing: .04em; opacity: .75">Batch <tk-time format="batch">01</tk-time> closes in <strong><tk-time format="short">Thursday</tk-time></strong> · arrives <strong><tk-time format="arrive">in ~10 days</tk-time></strong></span>
-      <span class="y-left" data-pass-show><b>{{ left }} of 100 left</b> · {{ section.settings.window_line }}</span>
-      <span class="y-left" style="font-weight: 600" data-rit-show hidden>{{ section.settings.upgrade_line }}</span>
+      <span class="y-left" data-pass-show hidden><b>{{ left }} of 100 left</b> · {{ section.settings.window_line }}</span>
+      {%- if section.settings.upgrade_line != blank -%}<span class="y-left" style="font-weight: 600" data-rit-show hidden>{{ section.settings.upgrade_line }}</span>{%- endif -%}
       <div style="display: flex; align-items: center; gap: 12px">
         <span style="display: flex; flex-direction: column">
-          <span class="y-wide" style="font-size: 24px; line-height: 1; white-space: nowrap" data-price data-pass="{% render 'tk-price', cents: passport_price %}" data-rit="{% render 'tk-price', cents: ritual_price %}">{% render 'tk-price', cents: passport_price %}</span>
-          <span class="y-mono" style="font-size: 10px; opacity: .55; text-decoration: line-through" data-pass-show>{{ section.settings.future_price }}</span>
+          <span class="y-wide" style="font-size: 24px; line-height: 1; white-space: nowrap" data-price data-pass="{% render 'tk-price', cents: passport_price %}" data-rit="{% render 'tk-price', cents: ritual_price %}">{% render 'tk-price', cents: ritual_price %}</span>
+          <span class="y-mono" style="font-size: 10px; opacity: .55; text-decoration: line-through" data-pass-show hidden>{{ section.settings.future_price }}</span>
         </span>
-        <a class="y-btn" href="{{ base }}?edition=passport" data-cta data-track="pick_reserve">Reserve the Passport</a>
+        <a class="y-btn" href="{{ base }}?edition=ritual" data-cta data-track="pick_reserve">Get the Ritual</a>
       </div>
     </div>
   </tk-pick>

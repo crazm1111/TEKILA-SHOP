@@ -57,7 +57,7 @@
     connectedCallback() {
       if (this.__init) return; this.__init = 1;
       var self = this;
-      this.plan = 'passport'; this.open = false;
+      this.plan = 'ritual'; this.open = false;
       this.q = function (s) { return self.querySelector(s); };
       this.qa = function (s) { return Array.prototype.slice.call(self.querySelectorAll(s)); };
       var opts = this.qa('[data-plan]');
@@ -99,7 +99,7 @@
       this.qa('[data-pass-show]').forEach(function (el) { el.hidden = !p; });
       this.qa('[data-rit-show]').forEach(function (el) { el.hidden = p; });
       var price = this.q('[data-price]'); price.textContent = p ? price.dataset.pass : price.dataset.rit;
-      var cta = this.q('[data-cta]'); cta.textContent = p ? 'Reserve the Passport' : 'Reserve the Ritual';
+      var cta = this.q('[data-cta]'); cta.textContent = p ? 'Get the Passport' : 'Get the Ritual';
       cta.href = (this.dataset.base || '/products/tekila-anxiety') + '?edition=' + this.plan;
     }
   });

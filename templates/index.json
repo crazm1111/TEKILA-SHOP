@@ -19,9 +19,9 @@
         "heading": "Three\nsplashes\nbefore",
         "words": "date., room., presentation., call., heavy moment.",
         "tagline": "<strong>TEKILA Anxiety</strong> · a perfume ritual for your heavy moments.",
-        "card_title": "Passports 101–200",
-        "card_sub": "Window closes 31 Dec",
-        "cta_1": "Reserve yours",
+        "card_title": "Free delivery across Egypt",
+        "card_sub": "Made to order, every week",
+        "cta_1": "Get the Ritual",
         "cta_2": "Try the ritual ↓"
       }
     },
@@ -65,7 +65,7 @@
         "product": "tekila-anxiety",
         "heading": "Pick your way in.",
         "window_line": "Window 1 closes 31 Dec",
-        "upgrade_line": "Upgrade to the Passport for 700 EGP before 31 Dec",
+        "upgrade_line": "",
         "future_price": "2,900 from 1 Jan 2027"
       }
     },
@@ -94,7 +94,7 @@
           "type": "item",
           "settings": {
             "title": "Is delivery free?",
-            "body": "<p>Yes, across Cairo and Giza, by courier.</p>",
+            "body": "<p>Yes, everywhere in Egypt, by courier.</p>",
             "link_label": "",
             "link": ""
           }
@@ -103,7 +103,7 @@
           "type": "item",
           "settings": {
             "title": "How do I pay?",
-            "body": "<p>By InstaPay, within 24 hours of reserving. We confirm every order personally on WhatsApp.</p>",
+            "body": "<p>Online, by card, mobile wallet or Apple Pay. Your order is confirmed as soon as the payment goes through.</p>",
             "link_label": "",
             "link": ""
           }
@@ -153,7 +153,7 @@
     "sticky": {
       "type": "tk-sticky-bar",
       "settings": {
-        "cta": "Reserve"
+        "cta": "Get the Ritual"
       }
     }
   },

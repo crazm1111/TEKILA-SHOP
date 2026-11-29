@@ -43,3 +43,6 @@
 .pk .cb-rule{height:3px;border-radius:2px;background:rgba(23,19,16,.14)}
 .pk .cb-card{right:20%;width:104px;height:66px;z-index:7;background:#E9A93C;border-radius:8px;box-shadow:0 6px 14px rgba(23,19,16,.25);padding:8px;display:flex;flex-direction:column;justify-content:space-between}
 @media (prefers-reduced-motion:reduce){.pk *{animation:none!important;transition:none!important}}
+
+/* Ritual view: hide Passport-only perks instead of striking them out */
+.za-li.za-off { display: none; }
