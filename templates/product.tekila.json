@@ -168,22 +168,12 @@
             "link_label": "",
             "link": ""
           }
-        },
-        "a4": {
-          "type": "item",
-          "settings": {
-            "title": "Questions? Talk to us",
-            "body": "<p>A real person answers on WhatsApp, usually within the day.</p>",
-            "link_label": "Message us on WhatsApp",
-            "link": "https://wa.me/201114940444"
-          }
         }
       },
       "block_order": [
         "a1",
         "a2",
-        "a3",
-        "a4"
+        "a3"
       ],
       "settings": {
         "style": "pdp",
